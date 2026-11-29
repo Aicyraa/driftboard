@@ -1,25 +1,30 @@
 {
-  "name": "driftboard",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.23.0",
-      "onFail": "download"
-    }
-  },
-  "packageManager": "pnpm@12.23.0",
-  "type": "module",
-  "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "turbo": "^2.11.13"
-  }
+	"name": "driftboard",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "turbo run dev",
+		"build": "turbo run build",
+		"start": "turbo run start",
+		"lint": "pnpm exec biome lint .",
+		"format": "pnpm exec biome check --write .",
+		"check-types": "turbo run check-types"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"devEngines": {
+		"packageManager": {
+			"name": "pnpm",
+			"version": "12.23.0",
+			"onFail": "download"
+		}
+	},
+	"packageManager": "pnpm@12.23.0",
+	"type": "module",
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.9",
+		"turbo": "^2.11.13"
+	}
 }
