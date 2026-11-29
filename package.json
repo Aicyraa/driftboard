@@ -1,27 +1,25 @@
 {
-  "name": "webpack-template",
+  "name": "driftboard",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "webpack serve --open --config webpack.dev.js",
-    "build": "webpack --config webpack.prod.js",
-    "deploy": "git push subtree --prefix dist origin gh-pages"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
-  "license": "MIT",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.23.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.23.0",
   "type": "module",
   "devDependencies": {
-    "css-loader": "^7.1.4",
-    "html-loader": "^5.1.0",
-    "html-webpack-plugin": "^5.6.6",
-    "style-loader": "^4.0.0",
-    "webpack": "^5.105.2",
-    "webpack-cli": "^6.0.1",
-    "webpack-dev-server": "^5.2.3"
-  },
-  "dependencies": {
-    "date-fns": "^4.1.0"
+    "@biomejs/biome": "^2.6.9",
+    "turbo": "^2.11.13"
   }
 }
