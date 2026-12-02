@@ -8,23 +8,27 @@
     "start": "node --env-file=.env.local dist/index.js",
     "lint": "pnpm exec biome lint .",
     "format": "pnpm exec biome check --write .",
-    "db:generate": "node --env-file=.env.local ./node_modules/prisma/dist/prisma.js contract emit",
-    "db:migrate:plan": "node --env-file=.env.local ./node_modules/prisma/dist/prisma.js migration plan --name",
-    "db:migrate": "node --env-file=.env.local ./node_modules/prisma/dist/prisma.js db migrate"
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate dev",
+    "db:migrate:deploy": "prisma migrate deploy",
+    "db:push": "prisma db push",
+    "db:studio": "prisma studio"
   },
   "dependencies": {
     "@hono/node-server": "^2.1.3",
     "@hono/zod-validator": "^0.9.1",
-    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "better-auth": "^1.7.29",
     "dotenv": "^18.0.10",
     "hono": "^4.13.16",
     "pg": "^8.23.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@prisma/cli-engine": "0.10.4",
     "@types/node": "^26.1.1",
-    "prisma": "8.0.0-rc.36",
+    "@types/pg": "^8.23.1",
+    "prisma": "^7.10.1",
     "tsx": "^4.23.0",
     "typescript": "^7.0.2"
   }

@@ -5,15 +5,14 @@
 		"strict": true,
 		"verbatimModuleSyntax": true,
 		"skipLibCheck": true,
-		"types": [
-   "node"
-  ],
+		"types": ["node", "pg"],
 		"jsx": "react-jsx",
 		"jsxImportSource": "hono/jsx",
 		"rootDir": "./src",
-  "outDir": "./dist",
-  "moduleResolution": "bundler",
-  "resolveJsonModule": true
+		"outDir": "./dist",
+		"moduleResolution": "bundler",
+		"resolveJsonModule": true
 	},
-	"exclude": ["node_modules"]
+	"include": ["src"],
+	"exclude": ["node_modules", "dist"]
 }
